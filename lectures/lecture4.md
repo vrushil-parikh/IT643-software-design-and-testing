@@ -4,7 +4,7 @@ delivery date:
 ---
 #### Quick recap
 - Programming paradigms
-	prodecural => modular => Object oriented => Generic programming
+	Procedural => modular => Object oriented => Generic programming
 
 ---
 #### Agenda
